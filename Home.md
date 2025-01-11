@@ -14,7 +14,7 @@ Clone the repository:
 
 bash
 Copy code
-git clone https://github.com/username/html-css-js-projects.git
+git clone https://github.com/Aakashnath645/Javascript-Projects.git
 Navigate to the desired project folder:
 
 bash
